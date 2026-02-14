@@ -1,0 +1,19 @@
+{
+  "call_example_1": "Hi, I need to book an appointment. My name is Sarah Chen. My date of birth is 03/22/1985. You can reach me at 555-123-4567. I'd like to see Dr. Martinez sometime next week if possible.",
+  "call_example_2": "I need help right away. I'm having chest pain and shortness of breath. I've had it for about an hour. This is Robert Kim, date of birth 1972-05-14. Please have someone call me at 555-234-5678.",
+  "call_example_3": "Hi, I have a question about my bill. I got a statement in the mail and I think there's an error with my insurance. Can someone call me back? My name is Maria Garcia.",
+  "call_example_4": "Hello, I'm calling about a prescription refill. This is James Wilson. I'm out of my blood pressure medication and need to get it refilled. My phone number is (555) 987-6543.",
+  "call_example_5": "Hi, I was just wondering what your office hours are and if you're open on Saturdays. Thanks.",
+  "appointment_booking": "Hi, I need to book an appointment. My name is Sarah Chen. My date of birth is 03/22/1985. You can reach me at 555-123-4567. I'd like to see Dr. Martinez sometime next week if possible.",
+  "appointment_booking_short": "I'd like to schedule a visit for next Tuesday. This is David Park, DOB 1992-08-15. My number is 555-111-2222.",
+  "prescription_refill": "Hello, I'm calling about a prescription refill. This is James Wilson. I'm out of my blood pressure medication and need to get it refilled. My phone number is (555) 987-6543.",
+  "prescription_refill_with_dob": "Hi, I need a refill on my allergy medication. Name is Lisa Nguyen, date of birth 05/10/1988. Please call me back at 555-444-5555.",
+  "billing_question": "Hi, I have a question about my bill. I got a statement in the mail and I think there's an error with my insurance. Can someone call me back? My name is Maria Garcia.",
+  "billing_question_with_phone": "I'm calling about a payment issue. The charge on my card doesn't match what I was quoted. This is Tom Bradley, 555-666-7777. Can someone from billing call me?",
+  "urgent_medical_issue": "I need help right away. I'm having chest pain and shortness of breath. I've had it for about an hour. This is Robert Kim, date of birth 1972-05-14. Please have someone call me at 555-234-5678.",
+  "urgent_medical_issue_severe_pain": "I'm in severe pain and I can't breathe properly. It's an emergency. My name is Chris Evans, DOB 1980-12-01. Call me at 555-999-0000.",
+  "medium_urgency_appointment": "I need to see a doctor as soon as possible. I've had a fever for three days. My name is Amy Foster, birth date 1975-04-20. Reach me at 555-333-4444.",
+  "general_inquiry": "Hi, I was just wondering what your office hours are and if you're open on Saturdays. Thanks.",
+  "general_inquiry_no_pii": "Do you do flu shots? And do I need an appointment for that?",
+  "minimal_info": "I need to talk to someone about my last visit."
+}
